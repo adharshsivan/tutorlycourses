@@ -1,0 +1,6 @@
+{
+  "name": "Tutorly Course Library",
+  "description": "Game Design & Development Mastery: four months from concept to a game published on Google Play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
